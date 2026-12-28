@@ -1,0 +1,34 @@
+@font-face{font-family:Poppins;src:url(Poppins-Regular.ttf) format('truetype');font-weight:300 400;font-display:swap}
+@font-face{font-family:Poppins;src:url(Poppins-Medium.ttf) format('truetype');font-weight:500;font-display:swap}
+@font-face{font-family:Poppins;src:url(Poppins-SemiBold.ttf) format('truetype');font-weight:600;font-display:swap}
+@font-face{font-family:Poppins;src:url(Poppins-Bold.ttf) format('truetype');font-weight:700 800;font-display:swap}
+@font-face{font-family:'Font Awesome 6 Free';src:url(fa-solid-900.woff2) format('woff2');font-weight:900;font-display:block}
+@font-face{font-family:'Font Awesome 6 Brands';src:url(fa-brands-400.woff2) format('woff2');font-weight:400;font-display:block}
+.fas,.fab{display:inline-block;font-style:normal;font-variant:normal;line-height:1;text-rendering:auto;-webkit-font-smoothing:antialiased}
+.fas{font-family:'Font Awesome 6 Free';font-weight:900}
+.fab{font-family:'Font Awesome 6 Brands';font-weight:400}
+.fa-linkedin::before{content:"\f08c"}
+.fa-github::before{content:"\f09b"}
+.fa-shield-alt::before{content:"\f3ed"}
+.fa-envelope::before{content:"\f0e0"}
+.fa-map-marker-alt::before{content:"\f3c5"}
+.fa-briefcase::before{content:"\f0b1"}
+.fa-file-pdf::before{content:"\f1c1"}
+.fa-book::before{content:"\f02d"}
+.fa-external-link-alt::before{content:"\f35d"}
+.fa-graduation-cap::before{content:"\f19d"}
+.fa-network-wired::before{content:"\f6ff"}
+.fa-university::before{content:"\f19c"}
+.fa-laptop-code::before{content:"\f5fc"}
+.fa-trophy::before{content:"\f091"}
+.fa-award::before{content:"\f559"}
+.fa-certificate::before{content:"\f0a3"}
+.fa-moon::before{content:"\f186"}
+.fa-sun::before{content:"\f185"}
+.fa-plane::before{content:"\f072"}
+.fa-camera::before{content:"\f030"}
+.fa-chess::before{content:"\f439"}
+.fa-puzzle-piece::before{content:"\f12e"}
+.fa-users::before{content:"\f0c0"}
+.fa-hands-helping::before{content:"\f4c4"}
+.fa-flask::before{content:"\f0c3"}

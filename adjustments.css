@@ -1,0 +1,27 @@
+/* Preserve the reference dark theme. Fix the original empty light-theme rule,
+   label wrapping, keyboard focus and reduced-motion behavior. */
+body.light-theme{--primary-dark:#f5f9fa;--secondary-dark:#e8f0f3;--tertiary-dark:#fff;--accent-color:#007c91;--accent-hover:#00617a;--accent-color-2:#087f56;--accent-color-3:#994677;--text-primary:#142c35;--text-secondary:#263c47;--text-muted:#506774;--border-color:#cadce3;--glow-effect:none;--box-shadow:0 10px 30px -15px rgba(31,58,70,.3)}
+.light-theme header{background:rgba(246,250,251,.96)}
+.light-theme .hero{background:radial-gradient(circle at 10% 20%,#d9f5f5 0%,#f5f9fa 80%)}
+.light-theme .primary-btn{color:#fff}
+.light-theme .shield{text-shadow:none;animation:none}
+.light-theme .certification-logo,.light-theme .achievement-icon,.light-theme .training-icon,.light-theme .contact-info-item .icon{color:#fff}
+.light-theme .certification-logo i,.light-theme .training-icon i,.light-theme .contact-info-item .icon i{color:#fff}
+.contact-item span,.contact-info-item .text{min-width:0;overflow-wrap:anywhere}
+[role=button]:focus-visible,a:focus-visible,button:focus-visible{outline:2px solid var(--accent-color);outline-offset:4px}
+.no-scroll{overflow:hidden}
+@media(max-width:399px){.skills-container{grid-template-columns:minmax(0,1fr)}.timeline-item{padding-right:0}.timeline-content{padding:1rem}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}html{scroll-behavior:auto}}
+
+/* Personal palette and compact interests; preserve template composition. */
+header{background-color:rgba(8,15,25,.96)}
+body.light-theme{--accent-color:#087f76;--accent-hover:#05665f}
+.interests-heading{font-size:1.05rem;margin-top:1.5rem;margin-bottom:.65rem;color:var(--accent-color)}
+.interest-list{display:flex;flex-wrap:wrap;gap:.55rem}
+.interest-list span{display:inline-flex;align-items:center;gap:.5rem;background:var(--tertiary-dark);border:1px solid var(--border-color);padding:.5rem .8rem;border-radius:.4rem;color:var(--text-secondary);font-size:.875rem}
+.interest-list i{color:var(--accent-color)}
+.coursework{margin-top:.8rem}
+#certifications .trainings-container{margin-top:2rem}
+@media(min-width:993px) and (max-width:1200px){.nav-links{gap:1rem}.nav-links li a{font-size:.81rem}}
+@media(min-width:993px) and (max-width:1200px){.nav-links{gap:.5rem}.nav-links li a{padding:.5rem .45rem}}
+@media(max-width:992px){.nav-links{overflow-y:auto;justify-content:safe center;padding:1.5rem 0}}
