@@ -1,0 +1,63 @@
+/* Preserve the reference dark theme. Fix the original empty light-theme rule,
+   label wrapping, keyboard focus and reduced-motion behavior. */
+body.light-theme{--primary-dark:#f5f9fa;--secondary-dark:#e8f0f3;--tertiary-dark:#fff;--accent-color:#007c91;--accent-hover:#00617a;--accent-color-2:#087f56;--accent-color-3:#994677;--text-primary:#142c35;--text-secondary:#263c47;--text-muted:#506774;--border-color:#cadce3;--glow-effect:none;--box-shadow:0 10px 30px -15px rgba(31,58,70,.3)}
+.light-theme header{background:rgba(246,250,251,.96)}
+.light-theme .hero{background:radial-gradient(circle at 10% 20%,#d9f5f5 0%,#f5f9fa 80%)}
+.light-theme .primary-btn{color:#fff}
+.light-theme .shield{text-shadow:none;animation:none}
+.light-theme .certification-logo,.light-theme .achievement-icon,.light-theme .training-icon,.light-theme .contact-info-item .icon{color:#fff}
+.light-theme .certification-logo i,.light-theme .training-icon i,.light-theme .contact-info-item .icon i{color:#fff}
+.contact-item span,.contact-info-item .text{min-width:0;overflow-wrap:anywhere}
+[role=button]:focus-visible,a:focus-visible,button:focus-visible{outline:2px solid var(--accent-color);outline-offset:4px}
+.no-scroll{overflow:hidden}
+@media(max-width:399px){.skills-container{grid-template-columns:minmax(0,1fr)}.timeline-item{padding-right:0}.timeline-content{padding:1rem}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}html{scroll-behavior:auto}}
+
+/* Personal palette and compact interests; preserve template composition. */
+header{background-color:rgba(8,15,25,.96)}
+body.light-theme{--accent-color:#087f76;--accent-hover:#05665f}
+.interests-heading{font-size:1.05rem;margin-top:1.5rem;margin-bottom:.65rem;color:var(--accent-color)}
+.interest-list{display:flex;flex-wrap:wrap;gap:.55rem}
+.interest-list span{display:inline-flex;align-items:center;gap:.5rem;background:var(--tertiary-dark);border:1px solid var(--border-color);padding:.5rem .8rem;border-radius:.4rem;color:var(--text-secondary);font-size:.875rem}
+.interest-list i{color:var(--accent-color)}
+.coursework{margin-top:.8rem}
+#certifications .trainings-container{margin-top:2rem}
+@media(min-width:993px) and (max-width:1200px){.nav-links{gap:1rem}.nav-links li a{font-size:.81rem}}
+@media(min-width:993px) and (max-width:1200px){.nav-links{gap:.5rem}.nav-links li a{padding:.5rem .45rem}}
+@media(max-width:992px){.nav-links{overflow-y:auto;justify-content:safe center;padding:1.5rem 0}}
+
+/* Consistent training, role overview and language cards. */
+#certifications .uniform-training{grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:1fr;gap:1.5rem}
+.uniform-training .certification-card{display:flex;flex-direction:column;align-items:stretch;padding:1.5rem;min-width:0;min-height:230px;border:1px solid var(--border-color)}
+.training-card-top{display:flex;align-items:center;justify-content:space-between;gap:.75rem;margin-bottom:1rem}
+.uniform-training .certification-logo{width:48px;height:48px;margin:0}
+.uniform-training .certification-logo i{font-size:1.3rem}
+.training-year{font-size:.8rem;color:var(--accent-color);font-weight:600;background:rgba(81,214,190,.08);padding:.3rem .65rem;border-radius:1rem}
+.uniform-training .certification-content{display:flex;flex-direction:column;gap:.6rem}
+.uniform-training .certification-content h3{font-size:1.06rem;line-height:1.4;margin:0}
+.training-provider{font-size:.82rem;color:var(--text-muted);line-height:1.55}
+.training-description{font-size:.875rem;line-height:1.6;color:var(--text-secondary);border-top:1px solid var(--border-color);padding-top:.75rem;margin-top:auto}
+#experience .timeline{max-width:1000px}
+.responsibility-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.75rem;margin-top:.6rem}
+.responsibility-card{padding:1rem;border:1px solid var(--border-color);border-radius:var(--border-radius);background:var(--secondary-dark);min-width:0}
+.responsibility-card>i{display:block;color:var(--accent-color);font-size:1.1rem;margin-bottom:.65rem}
+.responsibility-card h4{font-size:.91rem;font-weight:600;color:var(--text-primary);line-height:1.35;margin-bottom:.45rem}
+.responsibility-description{font-size:.82rem;color:var(--text-secondary);line-height:1.6}
+.languages{background:var(--primary-dark);padding:var(--spacing-xl) 0}
+.language-grid{max-width:800px;margin:0 auto;display:grid;grid-template-columns:1.3fr 1fr;gap:1rem}
+.language-card{background:var(--tertiary-dark);border:1px solid var(--border-color);border-radius:var(--border-radius);padding:1.1rem 1.35rem;box-shadow:var(--box-shadow);transition:var(--transition)}
+.language-card:hover{transform:translateY(-3px)}
+.language-card h3{font-size:1.05rem;margin:0}
+.english-card{display:flex;flex-direction:column;justify-content:space-between;gap:1.25rem}
+.language-score-heading{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.language-meta{font-size:.8rem;color:var(--text-muted);margin-top:.3rem}
+.ielts-score{font-size:2.35rem;color:var(--accent-color);line-height:1;white-space:nowrap}
+.ielts-score span{font-size:.9rem;color:var(--text-muted);font-weight:500}
+.ielts-breakdown{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}
+.ielts-breakdown>div{font-size:.8rem;color:var(--text-muted);background:var(--secondary-dark);border-radius:.35rem;padding:.65rem .85rem}
+.ielts-breakdown strong{display:block;font-size:1.15rem;color:var(--text-primary);margin-top:.15rem}
+.other-languages{display:grid;gap:.65rem;grid-template-rows:repeat(3,1fr)}
+.other-languages .language-card{display:flex;align-items:center}
+@media(min-width:993px){.nav-links{gap:clamp(.15rem,.55vw,.7rem)}.nav-links li a{padding:.5rem clamp(.25rem,.45vw,.65rem);font-size:clamp(.75rem,1.03vw,.875rem);white-space:nowrap}}
+@media(max-width:992px){#certifications .uniform-training{grid-template-columns:repeat(2,minmax(0,1fr))}.responsibility-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){#certifications .uniform-training,.responsibility-grid,.language-grid{grid-template-columns:minmax(0,1fr)}#certifications .uniform-training{grid-auto-rows:auto}.uniform-training .certification-card{min-height:0}.other-languages{grid-template-rows:auto}#experience .timeline-item{padding-right:0}}
